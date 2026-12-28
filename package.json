@@ -1,0 +1,14 @@
+{
+  "name": "seedledger",
+  "version": "1.0.0",
+  "description": "Allotment garden records: sowing dates, bed plans and harvest notes for one gardening group.",
+  "main": "app.js",
+  "private": true,
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node app.js"
+  }
+}

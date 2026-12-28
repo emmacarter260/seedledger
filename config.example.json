@@ -1,0 +1,6 @@
+{
+  "groupKey": "replace-with-the-group-key",
+  "port": 0,
+  "syncPath": "/api/seed-sync",
+  "streamPath": "/api/seed-stream"
+}

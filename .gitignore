@@ -1,0 +1,5 @@
+config.json
+key.txt
+*.key
+node_modules/
+.env
